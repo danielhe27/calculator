@@ -1,0 +1,50 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 20px;
+}
+
+h1 {
+  margin-bottom: 10px;
+}
+
+h2 {
+  margin-top: 20px;
+  margin-bottom: 8px;
+}
+
+p {
+  margin-bottom: 8px;
+}
+
+/* Simple table style */
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+th,
+td {
+  border: 1px solid black;
+  padding: 6px;
+  text-align: left;
+}
+
+/* Images */
+img {
+  margin-right: 8px;
+  margin-bottom: 8px;
+}
+
+/* Buttons */
+button {
+  padding: 6px 10px;
+  margin-right: 4px;
+  margin-bottom: 4px;
+  border: 1px solid black;
+  background-color: lightgray;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #dddddd;
+}

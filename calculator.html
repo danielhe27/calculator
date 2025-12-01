@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Project Calculator</title>
+
+  <!-- math.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjs/10.6.4/math.min.js"
+          crossorigin="anonymous"></script>
+
+  <!-- calculator styles -->
+  <link rel="stylesheet" href="calculator.css">
+
+  <!-- calculator logic -->
+  <script src="calculator.js" defer></script>
+</head>
+<body>
+
+  <h1>Project Calculator</h1>
+
+  <p>
+    <a href="index.html">SDLC Page</a> |
+    <a href="calculator.html">Project Calculator</a>
+  </p>
+
+  <div id="calcu">
+    <p>Use the buttons or your keyboard to calculate.</p>
+
+    <!-- Display -->
+    <input type="text" id="result" readonly>
+
+    <!-- Keys -->
+    <div class="keys">
+      <button class="btn-clear" onclick="clr()">C</button>
+      <button class="btn-op" onclick="dis('/')">/</button>
+      <button class="btn-op" onclick="dis('*')">*</button>
+      <button class="btn-op" onclick="dis('-')">-</button>
+
+      <button onclick="dis('7')">7</button>
+      <button onclick="dis('8')">8</button>
+      <button onclick="dis('9')">9</button>
+      <button class="btn-op" onclick="dis('+')">+</button>
+
+      <button onclick="dis('4')">4</button>
+      <button onclick="dis('5')">5</button>
+      <button onclick="dis('6')">6</button>
+      <button class="btn-op" onclick="dis('%')">%</button>
+
+      <button onclick="dis('1')">1</button>
+      <button onclick="dis('2')">2</button>
+      <button onclick="dis('3')">3</button>
+      <button onclick="dis('.')">.</button>
+
+      <button class="btn-zero" onclick="dis('0')">0</button>
+      <button class="btn-equal" onclick="solve()">=</button>
+    </div>
+  </div>
+
+  <h2>Change Result Text Color</h2>
+
+  <button onclick="changeResultColor('red')">Red</button>
+  <button onclick="changeResultColor('blue')">Blue</button>
+  <button onclick="changeResultColor('green')">Green</button>
+  <button onclick="changeResultColor('black')">Reset</button>
+
+</body>
+</html>
